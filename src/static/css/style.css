@@ -1,0 +1,149 @@
+body {
+    background-color: #0b0f17; /* Deep matte charcoal/ink canvas */
+    color: #f1f5f9;            /* Soft off-white text */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    padding: 0 1rem;
+}
+
+/* Container Restrictions */
+.container, .navbar {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Top Header Navigation */
+header {
+    background-color: #111827;
+    border-bottom: 2px solid #10b981; /* Neon mint accent border line */
+    margin-bottom: 2rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 1rem;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #10b981; /* Highlighting changes to neon mint on hover */
+}
+
+/* Page Intro Text */
+.page-header {
+    margin: 3.5rem 0;
+}
+
+.page-header h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.4rem;
+}
+
+.page-header p {
+    color: #94a3b8;
+    font-size: 1rem;
+}
+
+/* Grid Layout */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Card Style 1: Electric Fuchsia & Purple Gradient */
+.movie-card {
+    background: linear-gradient(135deg, #701a75 0%, #4c1d95 100%);
+    padding: 2rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Card Style 2: Deep Ocean & Royal Teal Gradient */
+.movie-card:nth-child(2n) {
+    background: linear-gradient(135deg, #065f46 0%, #1e3a8a 100%);
+}
+
+/* Card Style 3: Velvet Sunset Grape Gradient */
+.movie-card:nth-child(3n) {
+    background: linear-gradient(135deg, #831843 0%, #4a044e 100%);
+}
+
+.movie-card h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.4rem;
+}
+
+/* Luminous Translucent Badges */
+.badge {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #10b981; /* Clean neon text */
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.movie-card p {
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+/* Flat Accent Links */
+.card-link {
+    color: #10b981;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: auto;
+    transition: color 0.15s ease;
+}
+
+.card-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Muted Footer Row */
+footer {
+    margin-top: 6rem;
+    padding: 2.5rem 0;
+    text-align: center;
+    border-top: 1px solid #1f2937;
+    color: #4b5563;
+    font-size: 0.85rem;
+}

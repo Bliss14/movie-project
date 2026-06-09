@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="detail-container">
+    <a href="{% url 'movie_list' %}" class="back-btn">&larr; Back to Collection</a>
+    
+    <div class="detail-card">
+        <span class="badge-large">{{ movie.genre }}</span>
+        <h1>{{ movie.title }}</h1>
+        <p class="meta"><strong>Year:</strong> {{ movie.release_year }}</p>
+        <hr>
+        <h3>Synopsis</h3>
+        <p class="description">{{ movie.description }}</p>
+    </div>
+</div>
+{% endblock %}
